@@ -1,0 +1,19 @@
+{
+  "name": "Ventas y Pedidos",
+  "short_name": "Ventas y Pedidos",
+  "description": "Sistema de Gestión de Ventas, Pedidos, Cheques y Tareas",
+  "id": "/?source=pwa",
+  "start_url": "/?source=pwa",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#0f172a",
+  "theme_color": "#0f172a",
+  "icons": [
+    {
+      "src": "/icon.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}

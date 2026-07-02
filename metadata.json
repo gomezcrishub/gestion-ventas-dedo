@@ -1,0 +1,6 @@
+{
+  "name": "Ventas y Pedidos",
+  "description": "Aplicación de administración y gestión de ventas, pedidos, tareas de seguimiento y cheques emitidos con personalización de temas.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
